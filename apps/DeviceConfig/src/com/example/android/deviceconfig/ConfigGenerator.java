@@ -16,6 +16,9 @@
 
 package com.example.android.deviceconfig;
 
+// Generates a device XML configuration document (devices.xsd format) by probing the
+// current device's hardware/software capabilities at runtime and writing the result
+// to the public Downloads directory.
 import android.annotation.SuppressLint;
 import android.annotation.TargetApi;
 import android.content.Context;
