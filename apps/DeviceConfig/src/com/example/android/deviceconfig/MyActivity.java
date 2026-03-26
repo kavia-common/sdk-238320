@@ -1,3 +1,4 @@
+// Harmless header: touched by automation for a non-functional change (no behavior impact).
 /*
  * Copyright (C) 2012 The Android Open Source Project
  *
